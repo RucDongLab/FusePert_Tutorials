@@ -50,14 +50,3 @@ Preprocessing and prior construction only.
 
    Prepare expression data <tutorials/cross_context/HepG2/01_preprocess>
    Build biological priors <tutorials/cross_context/HepG2/02_build_priors>
-
-
-Held-out interferon-γ condition
--------------------------------
-
-Preprocessing only for the Frangieh melanoma experiment.
-
-.. toctree::
-   :maxdepth: 1
-
-   Prepare expression data <tutorials/cross_context/Frangieh21_IFNg/01_preprocess>

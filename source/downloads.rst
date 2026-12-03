@@ -6,14 +6,12 @@ Get the full tutorial repository to preserve the directory layout, or download i
 Shared data resources
 ----------------------------
 
-* :download:`cell_barcode_label_mapping.csv <../Data/datasets/Frangieh21/cell_barcode_label_mapping.csv>`
 * :download:`knocktf_k562.tsv.gz <../Data/resources/K562_networks/knocktf_k562.tsv.gz>`
 * :download:`Jurkat_to_K562_top20.zip <../Data/resources/K562_figures/Jurkat_to_K562_top20.zip>`
 
 Fixed splits
 ------------
 
-* :download:`cross_context / Frangieh21_IFNg / held_out_context <../Data/splits/cross_context/Frangieh21_IFNg/held_out_context/condition_split.csv>`
 * :download:`cross_context / HepG2 / held_out_context <../Data/splits/cross_context/HepG2/held_out_context/condition_split.csv>`
 * :download:`cross_context / Jurkat / held_out_context <../Data/splits/cross_context/Jurkat/held_out_context/condition_split.csv>`
 * :download:`cross_context / K562 / held_out_context <../Data/splits/cross_context/K562/held_out_context/condition_split.csv>`
@@ -59,7 +57,6 @@ Single-gene prediction
 Cross-context prediction
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-* :download:`Frangieh21_IFNg — Prepare expression data <tutorials/cross_context/Frangieh21_IFNg/01_preprocess.ipynb>`
 * :download:`HepG2 — Prepare expression data <tutorials/cross_context/HepG2/01_preprocess.ipynb>`
 * :download:`HepG2 — Build biological priors <tutorials/cross_context/HepG2/02_build_priors.ipynb>`
 * :download:`Jurkat — Prepare expression data <tutorials/cross_context/Jurkat/01_preprocess.ipynb>`

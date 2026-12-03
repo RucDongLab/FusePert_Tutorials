@@ -4,7 +4,7 @@ To run the examples, download the repository and open a terminal at its root. To
 
 ## Reading and running the examples
 
-All 38 notebooks include saved outputs that can be viewed on GitHub. To rerun them, you will need a separate FusePert environment and the data specified in each notebook. This tutorial repository does not distribute the FusePert implementation, its installer, or standalone analysis scripts. Of the archived runs, 34 report FusePert 1.1.0 and four do not report a version. For K562 network clustering, consult the notebook for the additional analysis helper it expects.
+All 37 notebooks include saved outputs that can be viewed on GitHub. To rerun them, you will need a separate FusePert environment and the data specified in each notebook. This tutorial repository does not distribute the FusePert implementation, its installer, or standalone analysis scripts. Of the archived runs, 33 report FusePert 1.1.0 and four do not report a version. For K562 network clustering, consult the notebook for the additional analysis helper it expects.
 
 ## What to download
 
@@ -12,7 +12,7 @@ The [downloads page](downloads.rst) lists bundled data resources, fixed splits a
 
 | Location | Contents |
 |---|---|
-| `Data/datasets/` | Raw and reference expression data; the Frangieh barcode mapping is included. |
+| `Data/datasets/` | Destination for separately downloaded raw and reference expression data. |
 | `Data/resources/` | Shared prior inputs and the supplied K562 network-analysis files. |
 | `Data/splits/` | Fixed assignments for the included protocols. |
 | `fusepert_workspace/` | Generated preprocessing files, priors, checkpoints and results. |
