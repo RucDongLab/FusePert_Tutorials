@@ -2,6 +2,8 @@
 
 To run the examples, download the repository and open a terminal at its root. To read the results online, go directly to [the K562 tutorial](tutorials/single_perturbation/K562/01_preprocess.ipynb).
 
+**Code availability.** The FusePert source code will be released publicly after the paper is published. Until then, you can read the example code and inspect the saved outputs in the tutorial notebooks.
+
 ## Reading and running the examples
 
 All 37 notebooks include saved outputs that can be viewed on GitHub. To rerun them, you will need a separate FusePert environment and the data specified in each notebook. This tutorial repository does not distribute the FusePert implementation, its installer, or standalone analysis scripts. Of the archived runs, 33 report FusePert 1.1.0 and four do not report a version. For K562 network clustering, consult the notebook for the additional analysis helper it expects.

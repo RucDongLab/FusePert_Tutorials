@@ -2,6 +2,8 @@
 
 Worked notebooks for predicting perturbation responses and interpreting gene networks with FusePert.
 
+**Code availability.** The FusePert source code will be released publicly after the paper is published. The tutorial notebooks, including their example code and saved outputs, are available now.
+
 **Start with [installation and data setup](source/installation.md), then work through K562: [prepare expression data](source/tutorials/single_perturbation/K562/01_preprocess.ipynb) → [build biological priors](source/tutorials/single_perturbation/K562/02_build_priors.ipynb) → [train and evaluate](source/tutorials/single_perturbation/K562/03_train_and_evaluate.ipynb).**
 
 ## Tutorial collection
